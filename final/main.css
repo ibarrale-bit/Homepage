@@ -1,0 +1,274 @@
+img {
+    max-width:100%;
+    cursor:url(click-rocket.svg) 30 4, auto;
+}
+
+a {
+    pointer-events:auto;
+    cursor:url(click-rocket.svg) 30 4, auto;
+}
+
+
+body {
+    background: url(galaxy.jpeg) no-repeat center fixed;
+    height:10000px;
+    width:10000px;
+    background-size: cover;
+    margin: 0;
+
+    cursor:url('rocket.svg') 30 4, auto;
+    /* cursor:url(new cursor image) 30 4 auto; */
+
+    color:antiquewhite;
+    font-family:'Courier New', Courier, monospace;
+    font-size:15px;
+    font-weight:bold;
+    text-align:left;
+    transform:translateX(5.85%) translateY(3.5%)
+}
+
+
+.solar-system {
+    height:100%;
+    width:100%;
+    position:relative; /*in order for absolute to work the parent container must be relative */
+}
+
+
+
+/* EXTRAS */
+
+.comets {
+    height:150px;
+    width:250px;
+    position:relative;
+
+    animation: move 120s infinite linear;
+}
+
+@keyframes move {
+    0% {
+        transform:translate(-50px,-50px);
+    }
+    100% {
+        transform:translate(10500px, 8000px);
+    }
+}
+
+.ufo {
+    height:100px;
+    width:150px;
+    position:relative;
+    translate: 3200px 3200px;
+}
+
+
+
+
+/* SUN + PLANETS */
+
+.sun {
+    height:400px;
+    width:400px;
+    position:absolute;
+    margin:auto;
+    top:50%;
+    left:50%;
+    translate:-50% -50%;
+}
+
+.mercury {
+    width:800px;
+    height:800px;
+   
+
+    animation:orbit 60s infinite linear;
+}
+
+.mercury img {
+    width:70px;
+    height:70px;
+    translate:0 -50%;
+
+    animation:orbit 15s infinite linear;
+}
+
+.venus {
+    width:1100px;
+    height:1100px;
+
+    animation:orbit 63s infinite linear;
+}
+
+.venus img {
+    width:80px;
+    height:80px;
+    translate:0 -50%;
+
+    animation:orbit 15s infinite linear;
+}
+
+.earth {
+    width:1500px;
+    height:1500px;
+
+    animation:orbit 68s infinite linear;
+}
+
+.earth img {
+    width:80px;
+    height:80px;
+    translate:0 -50%;
+
+    animation:orbit 5s infinite linear;
+}
+
+.mars {
+    width:2000px;
+    height:2000px;
+
+    animation:orbit 65s infinite linear;
+}
+
+.mars img {
+    width:70px;
+    height:70px;
+    translate:0 -50%;
+
+    animation:orbit 5s infinite linear;
+}
+
+.jupiter {
+    width:3000px;
+    height:3000px;
+
+    animation:orbit 95s infinite linear;
+}
+
+.jupiter img {
+    width:250px;
+    height:250px;
+    translate:0 -50%;
+
+    animation:orbit 15s infinite linear;
+}
+
+.saturn {
+    width:3700px;
+    height:3700px;
+
+    animation:orbit 103s infinite linear;
+}
+
+.saturn img {
+    width:360px;
+    height:200px;
+    translate:0 -50%;
+}
+
+.uranus {
+    width:4300px;
+    height:4300px;
+
+    animation:orbit 117s infinite linear;
+}
+
+.uranus img {
+    width:200px;
+    height:200px;
+    translate:0 -50%;
+
+    animation:orbit 15s infinite linear;
+}
+
+.neptune {
+    width:4900px;
+    height:4900px;
+
+    animation:orbit 120s infinite linear;
+}
+
+.neptune img {
+    width:190px;
+    height:190px;
+    translate:0 -50%;
+
+    animation:orbit 15s infinite linear;
+}
+
+.pluto {
+    width:5500px;
+    height:5500px;
+
+    animation:orbit 173s infinite linear;
+}
+
+.pluto img {
+    width:50px;
+    height:50px;
+    translate:0 -50%;
+
+    animation:orbit 15s infinite linear;
+}
+
+
+.orbit {
+    position:absolute;
+    pointer-events:none;
+    top:50%;
+    left:50%;
+    translate:-50% -50%;
+    border:1px solid white;
+    border-radius:50%;
+    text-align:center;
+}
+
+
+@keyframes orbit {
+    0% {
+        rotate:0;
+    }
+    100% {
+        rotate:360deg;
+    }
+}
+
+.planet-name {
+    position:absolute;
+    top:-60px;
+    left:50%;
+    translate:-50% 0;
+    opacity:0;
+}
+
+.orbit:hover .planet-name {
+    opacity:1;
+}
+
+.jupiter .planet-name,
+.saturn .planet-name,
+.uranus .planet-name,
+.neptune .planet-name {
+    top:-150px;
+}
+
+
+
+.star-name {
+    position:absolute;
+    top:-60px;
+    left:50%;
+    translate:-50% 0;
+    opacity:0;
+}
+
+.sun:hover .star-name {
+    top:-40px;
+    opacity:1;
+
+    color:antiquewhite;
+    font-family:'Courier New', Courier, monospace;
+    font-size:40px;
+    font-weight:bold;
+    text-align:left;
+}

@@ -1,0 +1,53 @@
+* {
+    box-sizing:border-box;
+}
+
+img {
+    max-width:100%;
+}
+
+body {
+    background:lightgoldenrodyellow;
+    transition: background .5s;
+}
+
+.responsive {
+    background:lightslategray;
+    padding:20px;
+    margin-bottom:10px;
+    max-width:700px;
+    border: 0px solid darkblue;
+
+    transition: all 1s;
+}
+
+/* min-width = mobile first, media queries get progressively larger */
+/* max-width = desktop first, media queries get progressively smaller */
+
+/* tablet styles*/
+@media screen and (max-width:600px) {
+    body {
+        background:lightblue;
+    }
+}
+
+.responsive {
+    background:lightskyblue;
+    border: 10px solid purple;
+}
+
+/* phone styles */
+@media screen and (min-width:1000px) {
+    body {
+        background:lightsalmon;
+    }
+}
+
+.responsive {
+    font-size:150%;
+    padding:50px;
+}
+
+/* img {
+max-width:100%;
+*/

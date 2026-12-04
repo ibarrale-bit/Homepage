@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+}
+
+
+img {
+    max-width:100%;
+}
+
+
+
+.box {
+    background: lightgray;
+    width:100px;
+    height:100px;
+    border:1px solid;
+    margin:10px 0;
+}
+
+
+.relative {
+    background:lightblue;
+    position:relative;
+    top:50px;
+    left:30px;
+}
+
+
+.fixed {
+    background: lightgreen;
+    position:fixed;
+    bottom:0;
+    right: 0px;
+    margin: 4px;;
+}
+
+
+.sticky {
+    background-color: lightpink;
+    position:sticky;
+    top:20px;
+    left:20px;
+
+}
+
+.absolute {
+    background:lightgoldenrodyellow;
+    position:absolute;
+    bottom:130px;
+}
+
+
+.parent {
+    background-color:lightgray;
+    width:300px;
+    height:300px;
+    position:relative;
+}
+
+.child {
+    background-color:lightslategray;
+    width:50px;
+    height:50px;
+    position:absolute;
+    top: -50px;
+    right:-50px;
+}
+
+
+.smiley {
+    background-color:blueviolet;
+    width:200px;
+    height:200px;
+    position:relative;
+}
+
+
+.eye {
+    background-color:darkorange;
+    width:30px;
+    height:30px;
+    border:6px solid white;
+    position:absolute;
+}
+
+
+.left {
+    top:40px;
+    left:40px;
+}
+
+
+.right {
+    top:40px;
+    right:40px;
+}
+
+
+.mouth {
+    background-color:darkorange;
+    width:100px;
+    height:30px;
+    position:absolute;
+    top:150px;
+    left:50px;
+    border-radius: 0 0 100% 100%;
+}
+
+.nose {
+    background-color:darkorange;
+    width:40px;
+    height:40px;
+    position:absolute;
+    top:80px;
+    left:80px;
+}
